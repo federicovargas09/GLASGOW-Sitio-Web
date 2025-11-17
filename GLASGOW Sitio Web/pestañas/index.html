@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio oficial de Glasgow - Home</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="contenedor-sitio">
+        <header class="site-header">
+            <div class="encabezado">
+                <div class="encabezado__capa">
+                    <p class="encabezado__subtitulo">Bienvenidos al sitio oficial de</p>
+                    <h1 class="encabezado__titulo">Glasgow</h1>
+                    <p class="encabezado__intro">
+                        <strong>Glasgow</strong> es una de las ciudades más vibrantes de 
+                        <em>Escocia</em>, reconocida por su arquitectura, su escena musical
+                        y la calidez de su gente. En este sitio vas a encontrar 
+                        información para planificar tu visita, descubrir sus barrios 
+                        y moverte como un local.
+                    </p>
+
+                </div>
+            </div>
+
+        
+            <nav class="barra-secciones" aria-label="Secciones principales del sitio">
+                <ul class="barra-secciones__lista">
+
+                    <li class="barra-secciones__item">
+                        <a href="index.html" class="barra-secciones__link barra-secciones__link--activa">
+                            <span class="barra-secciones__icono" aria-hidden="true">🏠</span>
+                            <span class="barra-secciones__texto">Home</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="turismo.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">🗺️</span>
+                            <span class="barra-secciones__texto">Turismo</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="info.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">ℹ️</span>
+                            <span class="barra-secciones__texto">Información</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="formulario.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">✉️</span>
+                            <span class="barra-secciones__texto">Formulario</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+        </header>
+
+
+        <main class="site-main">
+            <section class="section section--highlight" id="la-gente">
+
+                <div class="section-inner">
+
+                    <h2 class="section-title">La gente hace a Glasgow</h2>
+
+                    <div class="carrusel" aria-label="Galería de imágenes de Glasgow">
+
+                        <button class="carrusel__btn carrusel__btn--anterior" aria-label="Imagen anterior">
+                            ‹
+                        </button>
+
+                        <div class="carrusel__pista">
+
+                            <div class="carrusel__diapositiva carrusel__diapositiva--activa">
+                                <img src="../imágenes/principal.png" alt="Imagen 1 de Glasgow">
+                            </div>
+
+                            <div class="carrusel__diapositiva">
+                                <img src="../imágenes/museo.png" alt="Imagen 2 de Glasgow">
+                            </div>
+
+                            <div class="carrusel__diapositiva">
+                                <img src="../imágenes/rioClyde.png" alt="Imagen 3 de Glasgow">
+                            </div>
+
+                        </div>
+                        <button class="carrusel__btn carrusel__btn--siguiente" aria-label="Imagen siguiente">
+                            ›
+                        </button>
+                        <div class="carrusel__indicadores">
+                            <button class="carrusel__indicador carrusel__indicador--activo" data-diapo="0"></button>
+                            <button class="carrusel__indicador" data-diapo="1"></button>
+                            <button class="carrusel__indicador" data-diapo="2"></button>
+                        </div>
+
+                    </div>
+
+                    <p class="section-text">
+                        Glasgow es famosa por sus museos gratuitos, sus galerías de arte 
+                        y su agenda cultural permanente. Sin embargo, lo que realmente 
+                        la distingue es la actitud de su gente: abierta, creativa y con 
+                        un sentido del humor muy particular. 
+                        <strong>Muchos visitantes coinciden</strong> en que es la ciudad
+                        donde más fácil es sentirse parte de la comunidad.
+                    </p>
+
+                </div>
+            </section>
+
+
+
+            <section class="section section--quick-links" aria-label="Accesos rápidos">
+
+                <div class="section-inner">
+
+                    <h2 class="section-title">Accesos rápidos</h2>
+
+                    <div class="quick-links-grid">
+
+                        <article class="quick-link">
+                            <a href="info.html#estado-metro" class="quick-link__content">
+                                <div class="quick-link__image quick-link__image--metro"></div>
+                                <h3 class="quick-link__title">Estado del metro</h3>
+                            </a>
+                        </article>
+
+                        <article class="quick-link">
+                            <a href="turismo.html" class="quick-link__content">
+                                <div class="quick-link__image quick-link__image--turistas"></div>
+                                <h3 class="quick-link__title">Novedades para turistas</h3>
+                            </a>
+                        </article>
+
+                        <article class="quick-link">
+                            <a href="index.html" class="quick-link__content">
+                                <div class="quick-link__image quick-link__image--tramites"></div>
+                                <h3 class="quick-link__title">Trámites administrativos</h3>
+                            </a>
+                        </article>
+
+                        <article class="quick-link">
+                            <a href="formulario.html" class="quick-link__content">
+                                <div class="quick-link__image quick-link__image--telefonos"></div>
+                                <h3 class="quick-link__title">Teléfonos y mails útiles</h3>
+                            </a>
+                        </article>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+
+            <p>
+                Sitio web desarrollado por <strong>Federico Vargas</strong> para 
+                la materia <strong>Maquetado y Desarrollo Web</strong> -
+                <abbr title="Escuela de Arte Multimedial Da Vinci">Da Vinci</abbr>
+            </p>
+
+            <p>
+                Docente a cargo: <strong>Prof. Carlos Ferrer</strong> -
+                TP del 1° cuatrimestre 2025.
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="../carrusel.js"></script>
+
+</body>
+</html>

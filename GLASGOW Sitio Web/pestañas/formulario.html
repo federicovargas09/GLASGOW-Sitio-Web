@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio oficial de Glasgow - Formulario de contacto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="contenedor-sitio">
+        <header class="site-header">
+            <div class="encabezado">
+                <div class="encabezado__capa">
+                    <p class="encabezado__subtitulo">Sitio oficial de Glasgow</p>
+                    <h1 class="encabezado__titulo">Contacto</h1>
+                    <p class="encabezado__intro">
+                        Usá este formulario para ponerte en contacto con la oficina de
+                        turismo de <strong>Glasgow</strong>. Podés solicitar información
+                        general, hacer consultas sobre tu viaje o reservar una visita guiada
+                        por la ciudad.
+                    </p>
+
+                </div>
+            </div>
+
+            <nav class="barra-secciones" aria-label="Secciones principales del sitio">
+                <ul class="barra-secciones__lista">
+
+                    <li class="barra-secciones__item">
+                        <a href="index.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">🏠</span>
+                            <span class="barra-secciones__texto">Home</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="turismo.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">🗺️</span>
+                            <span class="barra-secciones__texto">Turismo</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="info.html" class="barra-secciones__link">
+                            <span class="barra-secciones__icono" aria-hidden="true">ℹ️</span>
+                            <span class="barra-secciones__texto">Información</span>
+                        </a>
+                    </li>
+
+                    <li class="barra-secciones__item">
+                        <a href="formulario.html" class="barra-secciones__link barra-secciones__link--activa">
+                            <span class="barra-secciones__icono" aria-hidden="true">✉️</span>
+                            <span class="barra-secciones__texto">Formulario</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+        </header>
+
+        <main class="site-main">
+
+            <section class="section" aria-labelledby="titulo-formulario">
+                <div class="section-inner section-inner--formulario">
+
+                    <h2 id="titulo-formulario" class="section-title">Contacto y reservas</h2>
+
+                    <p class="section-text section-text--centrado">
+                        Completá el siguiente formulario y el equipo de turismo de Glasgow
+                        se pondrá en contacto con vos para responder tu consulta o ayudarte
+                        a organizar tu visita.
+                    </p>
+
+                    <form class="formulario-contacto" action="gracias.html" method="get">
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="nombre" class="formulario-contacto__label">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" class="formulario-contacto__control" required>
+                        </div>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="apellido" class="formulario-contacto__label">Apellido</label>
+                            <input type="text" id="apellido" name="apellido" class="formulario-contacto__control" required>
+                        </div>
+
+                        <div class="formulario-contacto__grupo formulario-contacto__grupo--doble">
+                            <div>
+                                <label for="email" class="formulario-contacto__label">Correo electrónico</label>
+                                <input type="email" id="email" name="email" class="formulario-contacto__control" required>
+                            </div>
+                            <div>
+                                <label for="telefono" class="formulario-contacto__label">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" class="formulario-contacto__control" placeholder="+54 9 ...">
+                            </div>
+                        </div>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="ciudad" class="formulario-contacto__label">Ciudad / país de origen</label>
+                            <input type="text" id="ciudad" name="ciudad" class="formulario-contacto__control">
+                        </div>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="tipo-consulta" class="formulario-contacto__label">Motivo de tu consulta</label>
+                            <select id="tipo-consulta" name="tipo-consulta" class="formulario-contacto__control">
+                                <option value="info-general">Información general sobre Glasgow</option>
+                                <option value="visitas-guiadas">Reserva de visita guiada</option>
+                                <option value="alojamiento">Consultas sobre alojamiento</option>
+                                <option value="transporte">Consultas sobre transporte</option>
+                                <option value="otros">Otros motivos</option>
+                            </select>
+                        </div>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="zonas-interes" class="formulario-contacto__label">
+                                Lugares de Glasgow que te interesaría visitar
+                                <span class="formulario-contacto__ayuda">
+                                    (podés seleccionar más de una opción)
+                                </span>
+                            </label>
+                            <select id="zonas-interes"
+                                    name="zonas-interes"
+                                    class="formulario-contacto__control formulario-contacto__control--multiple"
+                                    multiple
+                                    size="4">
+                                <option value="centro">Centro de la ciudad y George Square</option>
+                                <option value="west-end">West End y Universidad de Glasgow</option>
+                                <option value="museos">Museos y galerías de arte</option>
+                                <option value="parques">Parques y espacios verdes</option>
+                                <option value="clyde">Zona del río Clyde y puentes</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="formulario-contacto__grupo formulario-contacto__grupo--fieldset">
+                            <legend class="formulario-contacto__label">¿Cómo preferís que te contactemos?</legend>
+
+                            <label class="formulario-contacto__opcion">
+                                <input type="radio" name="preferencia-contacto" value="email" checked>
+                                Correo electrónico
+                            </label>
+
+                            <label class="formulario-contacto__opcion">
+                                <input type="radio" name="preferencia-contacto" value="telefono">
+                                Llamada telefónica
+                            </label>
+
+                            <label class="formulario-contacto__opcion">
+                                <input type="radio" name="preferencia-contacto" value="whatsapp">
+                                Mensaje por WhatsApp
+                            </label>
+                        </fieldset>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="fecha" class="formulario-contacto__label">
+                                Fecha aproximada de tu visita
+                            </label>
+                            <input type="date" id="fecha" name="fecha" class="formulario-contacto__control">
+                        </div>
+
+                        <div class="formulario-contacto__grupo">
+                            <label for="mensaje" class="formulario-contacto__label">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" class="formulario-contacto__control formulario-contacto__control--textarea" rows="5" placeholder="Escribí aquí tus preguntas o detalles sobre el viaje..."></textarea>
+                        </div>
+
+                        <div class="formulario-contacto__grupo formulario-contacto__grupo--checkbox">
+                            <label class="formulario-contacto__opcion">
+                                <input type="checkbox" name="suscripcion" value="si" checked>
+                                Quiero recibir novedades y eventos de Glasgow por correo electrónico.
+                            </label>
+                        </div>
+                        
+                        <div class="formulario-contacto__acciones">
+                            <button type="submit" class="formulario-contacto__boton formulario-contacto__boton--principal">
+                                Enviar consulta
+                            </button>
+                            <button type="reset" class="formulario-contacto__boton formulario-contacto__boton--secundario">
+                                Borrar todo
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+
+            <p>
+                Sitio web desarrollado por <strong>Federico Vargas</strong> para 
+                la materia <strong>Maquetado y Desarrollo Web</strong> -
+                <abbr title="Escuela de Arte Multimedial Da Vinci">Da Vinci</abbr>
+            </p>
+
+            <p>
+                Docente a cargo: <strong>Prof. Carlos Ferrer</strong> -
+                TP del 1° cuatrimestre 2025.
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
